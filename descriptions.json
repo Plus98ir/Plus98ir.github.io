@@ -76,8 +76,8 @@
     "fa": "دریافت نسخه‌های اپ اندروید Smart-Cam (APK)."
   },
   "Smart-Screen": {
-    "en": "Modern replacement for the UsbMonitor app of 3.5-inch USB system-monitor screens (Turing Smart Screen rev A and clones). 4 pages, 7 themes, landscape + portrait. FA/EN.",
-    "fa": "جایگزین مدرن برنامهٔ UsbMonitor برای نمایشگرهای ۳.۵ اینچی USB مانیتور سیستم (Turing Smart Screen rev A و مشابه‌ها). ۴ صفحه، ۷ تم، افقی و عمودی. فارسی/انگلیسی."
+    "en": "Modern replacement for the UsbMonitor app of 3.5-inch USB system-monitor screens (Turing Smart Screen rev A and clones). 4 pages, 8 themes, landscape + portrait. One-file Windows installer, no Python needed. FA/EN.",
+    "fa": "جایگزین مدرن برنامهٔ UsbMonitor برای نمایشگرهای ۳.۵ اینچی USB مانیتور سیستم (Turing Smart Screen rev A و مشابه‌ها). ۴ صفحه، ۸ تم، افقی و عمودی. نصب‌کنندهٔ یک‌فایلی ویندوز، بدون نیاز به پایتون. فارسی/انگلیسی."
   },
   "Wake-on-LAN-Bot": {
     "en": "Wake and control your PC from your phone with a Bale/Telegram bot. Every button confirmed with your fingerprint (passkey), plus a kill switch. Works behind any modem.",
