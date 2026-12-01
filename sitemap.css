@@ -1,0 +1,57 @@
+urlset {
+  display: block;
+  min-height: 100vh;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 40px 20px;
+  background: #0d0d0f;
+  color: #e4e4e7;
+  font-family: system-ui, -apple-system, sans-serif;
+  counter-reset: item;
+}
+
+urlset::before {
+  content: "XML Sitemap — corenetbase.com";
+  display: block;
+  max-width: 820px;
+  margin: 0 auto 20px;
+  padding-bottom: 12px;
+  font-size: 24px;
+  font-weight: 700;
+  color: #ffffff;
+  border-bottom: 1px solid #27272a;
+}
+
+url {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  max-width: 820px;
+  margin: 0 auto 10px;
+  padding: 12px 18px;
+  box-sizing: border-box;
+  background: #16161a;
+  border: 1px solid #27272a;
+  border-radius: 8px;
+  counter-increment: item;
+  transition: background 0.15s, border-color 0.15s;
+}
+
+url:hover {
+  background: #1f1f26;
+  border-color: #ef4444;
+}
+
+url::before {
+  content: counter(item);
+  color: #71717a;
+  font-size: 13px;
+  min-width: 24px;
+}
+
+loc {
+  display: block;
+  color: #f4f4f5;
+  font-size: 14px;
+  word-break: break-all;
+}
