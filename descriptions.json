@@ -3,6 +3,10 @@
     "en": "Multi-protocol, multi-user panel (VMess, VLESS, Trojan, Shadowsocks, WireGuard, Hysteria, Tunnel, Mixed, HTTP, TUN, MTProto, AmneziaWG).",
     "fa": "پنل چندپروتکلی و چندکاربره (VMess، VLESS، Trojan، Shadowsocks، WireGuard، Hysteria، Tunnel، Mixed، HTTP، TUN، MTProto، AmneziaWG)."
   },
+  "3X-UI-Accent": {
+    "en": "Accent colors and a glassy style for the 3x-ui panel. A browser extension, so panel updates never undo it. 7 colors, light/dark/ultra-dark.",
+    "fa": "رنگ اصلی و ظاهر شیشه‌ای برای پنل 3x-ui. افزونه‌ی مرورگر است، پس با آپدیت پنل از بین نمی‌رود. ۷ رنگ، روشن/تیره/خیلی‌تیره."
+  },
   "3X-UI-Sub-Theme": {
     "en": "A modern one-file subscription page for 3x-ui panels: usage ring, live status, one-tap import into VPN apps, QR codes. FA/EN, dark/light.",
     "fa": "صفحهٔ اشتراک مدرن و تک‌فایلی برای پنل‌های 3x-ui: حلقهٔ مصرف، وضعیت زنده، افزودن با یک لمس به برنامه‌های VPN و کد QR. فارسی/انگلیسی، تیره/روشن."
@@ -35,9 +39,25 @@
     "en": "Fortnite V-Bucks & 160PL mission notifier 🚀",
     "fa": "ربات هشدار لحظه‌ای ماموریت‌های فورتنایت (V-Bucks و 160PL) 🚀"
   },
+  "FPS": {
+    "en": "Magisk on WSA: build the Windows Subsystem for Android with root and Google Apps in a few clicks.",
+    "fa": "Magisk روی WSA: ساخت زیرسیستم اندروید ویندوز با روت و سرویس‌های گوگل در چند کلیک."
+  },
+  "hiddify-user-front": {
+    "en": "The user-facing page of Hiddify panels: usage, QR code and app links, ready to fork and customize.",
+    "fa": "صفحهٔ کاربری پنل‌های Hiddify: مصرف، QR و لینک اپ‌ها، آمادهٔ فورک و شخصی‌سازی."
+  },
   "hiddify-user-page": {
     "en": "A one-file custom user page for Hiddify panels (Settings > User page URL).",
     "fa": "صفحهٔ کاربری سفارشی تک‌فایلی برای پنل‌های Hiddify (تنظیمات > آدرس صفحهٔ کاربر)."
+  },
+  "hiddifypanel": {
+    "en": "Hiddify admin panel: manage users, domains and many proxy protocols (Xray, Sing-box, REALITY, MTProxy).",
+    "fa": "پنل مدیریت Hiddify: مدیریت کاربران، دامنه‌ها و پروتکل‌های مختلف پروکسی (Xray، Sing-box، REALITY، MTProxy)."
+  },
+  "IDM-Theme": {
+    "en": "A modern dark look for Internet Download Manager: a new UI with Windows-style window buttons, plus a toolbar icon theme for IDM itself. Unofficial.",
+    "fa": "ظاهر مدرن و تیره برای Internet Download Manager: رابط کاربری جدید با دکمه‌های پنجره‌ی ویندوزی، به‌همراه تم آیکون تولبار برای خود IDM. غیررسمی."
   },
   "MagiskOnWSA": {
     "en": "Integrate Magisk root and Google Apps (OpenGApps) into WSA (Windows Subsystem for Android).",
@@ -67,9 +87,13 @@
     "en": "The RethinkDNS resolver that deploys to Cloudflare Workers, Deno Deploy, Fastly and Fly.io.",
     "fa": "ریزالور RethinkDNS که روی Cloudflare Workers، Deno Deploy، Fastly و Fly.io اجرا می‌شود."
   },
+  "serverless-dns2": {
+    "en": "A self-hosted, Pi-hole style DoH / DoT resolver that runs serverless on the edge (Cloudflare Workers, Deno Deploy, Fastly, Fly.io).",
+    "fa": "ریزالور DoH / DoT شخصی به سبک Pi-hole که بدون سرور روی لبهٔ شبکه اجرا می‌شود (Cloudflare Workers، Deno Deploy، Fastly، Fly.io)."
+  },
   "Smart-Caddy": {
     "en": "Smart reverse proxy management for Caddy, in one script.",
-    "fa": "مدیریت هوشمند ریورس پراکسی Caddy، در یک اسکریپت."
+    "fa": "مدیریت هوشمند ریورس پراکسی Caddy، در یک اسکریپت.همچی تمام."
   },
   "Smart-Cam-Releases": {
     "en": "Smart-Cam Android app releases (APK).",
@@ -78,6 +102,10 @@
   "Smart-Screen": {
     "en": "Modern replacement for the UsbMonitor app of 3.5-inch USB system-monitor screens (Turing Smart Screen rev A and clones). 4 pages, 8 themes, landscape + portrait. One-file Windows installer, no Python needed. FA/EN.",
     "fa": "جایگزین مدرن برنامهٔ UsbMonitor برای نمایشگرهای ۳.۵ اینچی USB مانیتور سیستم (Turing Smart Screen rev A و مشابه‌ها). ۴ صفحه، ۸ تم، افقی و عمودی. نصب‌کنندهٔ یک‌فایلی ویندوز، بدون نیاز به پایتون. فارسی/انگلیسی."
+  },
+  "SSH-Servers": {
+    "en": "One click into your SSH servers on Windows, plus an Android SSH app with a built-in terminal. The same list on both, synced and encrypted through your own GitHub.",
+    "fa": "با یک کلیک روی ویندوز به سرورهای SSH وصل شو، به‌همراه اپ اندروید با ترمینال SSH داخلی. همون لیست روی هر دو، رمزنگاری‌شده و سینک‌شده از طریق GitHub خودت."
   },
   "Wake-on-LAN-Bot": {
     "en": "Wake and control your PC from your phone with a Bale/Telegram bot. Every button confirmed with your fingerprint (passkey), plus a kill switch. Works behind any modem.",
@@ -90,34 +118,6 @@
   "XUI-Manager": {
     "en": "Android app to manage 3X-UI, Alireza X-UI and Marzban panels.",
     "fa": "مدیریت پنل‌های 3X-UI، علیرضا X-UI و مرزبان از روی گوشی."
-  },
-  "SSH-Servers": {
-    "en": "One click into your SSH servers on Windows, plus an Android SSH app with a built-in terminal. The same list on both, synced and encrypted through your own GitHub.",
-    "fa": "با یک کلیک روی ویندوز به سرورهای SSH وصل شو، به‌همراه اپ اندروید با ترمینال SSH داخلی. همون لیست روی هر دو، رمزنگاری‌شده و سینک‌شده از طریق GitHub خودت."
-  },
-  "IDM-Theme": {
-    "en": "A modern dark look for Internet Download Manager: a new UI with Windows-style window buttons, plus a toolbar icon theme for IDM itself. Unofficial.",
-    "fa": "ظاهر مدرن و تیره برای Internet Download Manager: رابط کاربری جدید با دکمه‌های پنجره‌ی ویندوزی، به‌همراه تم آیکون تولبار برای خود IDM. غیررسمی."
-  },
-  "3X-UI-Accent": {
-    "en": "Accent colors and a glassy style for the 3x-ui panel. A browser extension, so panel updates never undo it. 7 colors, light/dark/ultra-dark.",
-    "fa": "رنگ اصلی و ظاهر شیشه‌ای برای پنل 3x-ui. افزونه‌ی مرورگر است، پس با آپدیت پنل از بین نمی‌رود. ۷ رنگ، روشن/تیره/خیلی‌تیره."
-  },
-  "serverless-dns2": {
-    "en": "A self-hosted, Pi-hole style DoH / DoT resolver that runs serverless on the edge (Cloudflare Workers, Deno Deploy, Fastly, Fly.io).",
-    "fa": "ریزالور DoH / DoT شخصی به سبک Pi-hole که بدون سرور روی لبهٔ شبکه اجرا می‌شود (Cloudflare Workers، Deno Deploy، Fastly، Fly.io)."
-  },
-  "FPS": {
-    "en": "Magisk on WSA: build the Windows Subsystem for Android with root and Google Apps in a few clicks.",
-    "fa": "Magisk روی WSA: ساخت زیرسیستم اندروید ویندوز با روت و سرویس‌های گوگل در چند کلیک."
-  },
-  "hiddifypanel": {
-    "en": "Hiddify admin panel: manage users, domains and many proxy protocols (Xray, Sing-box, REALITY, MTProxy).",
-    "fa": "پنل مدیریت Hiddify: مدیریت کاربران، دامنه‌ها و پروتکل‌های مختلف پروکسی (Xray، Sing-box، REALITY، MTProxy)."
-  },
-  "hiddify-user-front": {
-    "en": "The user-facing page of Hiddify panels: usage, QR code and app links, ready to fork and customize.",
-    "fa": "صفحهٔ کاربری پنل‌های Hiddify: مصرف، QR و لینک اپ‌ها، آمادهٔ فورک و شخصی‌سازی."
   },
   "yujincheng08": {
     "en": "Fork of a GitHub profile README: a stats card and a top-languages bar.",
