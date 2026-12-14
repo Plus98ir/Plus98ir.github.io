@@ -126,5 +126,9 @@
   "Epic-Accounts": {
     "en": "Switch between your Epic Games accounts on one Windows user in one click: Epic opens already signed in. Separate Fortnite graphics per account, self-updating, FA/EN. Unofficial.",
     "fa": "بین اکانت‌های Epic Games روی یک یوزر ویندوز با یک کلیک جابه‌جا شو: Epic با همان اکانت وارد‌شده باز می‌شود. گرافیک Fortnite جدا برای هر اکانت، آپدیت خودکار، فارسی و انگلیسی. غیررسمی."
+  },
+  "luci-app-traffic-quota": {
+    "en": "Daily and monthly internet volume for every device on your OpenWrt router: over the limit it is slowed down or cut off. Live usage per device, LuCI app, FA/EN.",
+    "fa": "حجم اینترنت روزانه و ماهانه برای هر دستگاه روی روتر OpenWrt: بعد از سقف کند یا قطع می‌شود. مصرف زنده‌ی هر دستگاه، برنامه‌ی LuCI، فارسی و انگلیسی."
   }
 }
