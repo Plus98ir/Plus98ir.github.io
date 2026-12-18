@@ -130,5 +130,9 @@
   "luci-app-traffic-quota": {
     "en": "Daily and monthly internet volume for every device on your OpenWrt router: over the limit it is slowed down or cut off. Live usage per device, LuCI app, FA/EN.",
     "fa": "حجم اینترنت روزانه و ماهانه برای هر دستگاه روی روتر OpenWrt: بعد از سقف کند یا قطع می‌شود. مصرف زنده‌ی هر دستگاه، برنامه‌ی LuCI، فارسی و انگلیسی."
+  },
+  "luci-theme-corenet": {
+    "en": "Modern bilingual (FA/EN) LuCI theme for OpenWrt 25.12+ and 24.10: grouped sidebar, Ctrl+K menu search, live dashboard, Upgrade all, package mirror switch, dark/light mode.",
+    "fa": "تم مدرن و دوزبانه (فارسی/انگلیسی) LuCI برای OpenWrt 25.12+ و 24.10: منوی کناری دسته‌بندی‌شده، جست‌وجوی Ctrl+K، داشبورد زنده، آپدیت همه، تغییر سرور پکیج و حالت تیره/روشن."
   }
 }
