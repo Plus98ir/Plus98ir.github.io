@@ -683,6 +683,54 @@ html[dir="rtl"][data-skin="studio"] .card::after{-webkit-mask:radial-gradient(ci
   .card .fr{transition:box-shadow .5s cubic-bezier(.16,1,.3,1)!important}
   .card .fr img{transition:opacity .4s,transform .6s cubic-bezier(.16,1,.3,1)!important}
 }
+/* ===== Server Assistant modal (corenetbase.com main site) ===== */
+.asst-ov{position:fixed;inset:0;z-index:120;display:none;align-items:center;justify-content:center;padding:16px;
+  background:rgba(3,5,10,.76);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.asst-ov.on{display:flex;animation:asstFade .18s ease}
+@keyframes asstFade{from{opacity:0}to{opacity:1}}
+@keyframes asstPop{from{opacity:0;transform:translateY(10px) scale(.98)}to{opacity:1;transform:none}}
+.asst-card{position:relative;width:min(720px,100%);max-height:calc(100dvh - 32px);display:flex;flex-direction:column;gap:14px;
+  border-radius:22px;padding:22px;background:radial-gradient(110% 60% at 50% -15%,color-mix(in srgb,var(--a1) 18%,transparent),transparent 60%),var(--surface);
+  color:var(--fg);border:1px solid color-mix(in srgb,var(--a1) 34%,var(--line2));
+  box-shadow:0 30px 80px rgba(0,0,0,.62),0 0 42px -12px color-mix(in srgb,var(--a1) 40%,transparent);animation:asstPop .22s ease;overflow:hidden}
+.asst-hd{display:flex;align-items:flex-start;gap:12px;min-width:0}
+.asst-ic{width:44px;height:44px;border-radius:13px;flex:none;display:grid;place-items:center;color:#fff;
+  background:var(--grad);box-shadow:0 8px 22px -6px color-mix(in srgb,var(--a1) 65%,transparent)}
+.asst-ic svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.asst-ht{flex:1;min-width:0}
+.asst-ht h2{font-family:var(--display);font-size:clamp(18px,2.2vw,22px);font-weight:700;line-height:1.3;display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.asst-pill{font-family:var(--font);font-size:11.5px;font-weight:600;padding:2px 9px;border-radius:999px;direction:ltr;
+  color:var(--a1);background:color-mix(in srgb,var(--a1) 13%,transparent);border:1px solid color-mix(in srgb,var(--a1) 32%,transparent)}
+.asst-ht p{margin-top:4px;font-size:13.5px;color:var(--mut);line-height:1.7}
+.asst-x{width:36px;height:36px;border-radius:10px;border:1px solid var(--line2);background:var(--surface2);color:var(--mut);
+  cursor:pointer;display:grid;place-items:center;flex:none;transition:.16s}
+.asst-x:hover{color:var(--fg);border-color:var(--a1)}
+.asst-x svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+.asst-body{overflow-y:auto;display:grid;gap:12px;padding-inline-end:2px;min-width:0}
+.asst-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.asst-feat{border:1px solid var(--line2);border-radius:14px;padding:12px 13px;background:var(--surface2);display:grid;gap:6px;align-content:start;min-width:0;transition:border-color .18s}
+.asst-feat:hover{border-color:color-mix(in srgb,var(--a1) 45%,var(--line2))}
+.asst-fh{display:flex;align-items:center;gap:9px;min-width:0}
+.asst-fi{width:30px;height:30px;border-radius:9px;flex:none;display:grid;place-items:center;color:var(--a1);
+  background:color-mix(in srgb,var(--a1) 12%,transparent);border:1px solid color-mix(in srgb,var(--a1) 28%,transparent)}
+.asst-fi svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.asst-fh b{font-size:13.5px;font-weight:700;line-height:1.4;overflow-wrap:anywhere}
+.asst-feat p{font-size:12.8px;color:var(--mut);line-height:1.72;overflow-wrap:anywhere}
+.asst-note{border-inline-start:3px solid var(--a1);border-radius:10px;padding:9px 12px;
+  background:color-mix(in srgb,var(--a1) 7%,var(--surface2));font-size:12.6px;color:var(--mut);line-height:1.75}
+.asst-ft{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;padding-top:10px;border-top:1px solid var(--line)}
+.asst-go{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:42px;padding:0 18px;border-radius:12px;
+  background:var(--grad);color:#fff;font-weight:700;font-size:13.5px;text-decoration:none;border:0;cursor:pointer;
+  box-shadow:0 10px 24px -10px color-mix(in srgb,var(--a1) 70%,transparent);transition:transform .16s}
+.asst-go:hover{transform:translateY(-1px)}
+.asst-go svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+html[dir="rtl"] .asst-go svg{transform:scaleX(-1)}
+@media(max-width:600px){
+  .asst-card{padding:16px;border-radius:18px;max-height:calc(100dvh - 20px)}
+  .asst-grid{grid-template-columns:minmax(0,1fr)}
+  .asst-ft{flex-direction:column;align-items:stretch}
+  .asst-ft .btn,.asst-go{width:100%}
+}
 </style>
 </head>
 <body>
@@ -697,6 +745,7 @@ html[dir="rtl"][data-skin="studio"] .card::after{-webkit-mask:radial-gradient(ci
   <nav class="sidenav">
     <a href="#" data-nav="home" class="on"><svg viewBox="0 0 24 24"><path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg><span data-i="n_home">Home</span></a>
     <a href="#projects" data-nav="projects"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7.5" height="7.5" rx="2"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="2"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="2"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="2"/></svg><span data-i="n_projects">Projects</span></a>
+    <a href="https://assistant.corenetbase.com" data-assistant><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="7" rx="2"/><rect x="3" y="13" width="18" height="7" rx="2"/><path d="M7 7.5h.01M7 16.5h.01M11 7.5h6M11 16.5h4"/></svg><span data-i="n_assistant">Server Assistant</span></a>
     <a href="https://github.com/Plus98ir" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg><span>GitHub</span></a>
     <a href="#" data-support><svg viewBox="0 0 24 24"><path d="M17 8h1a4 4 0 0 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4z"/><path d="M6 2v2M10 2v2M14 2v2"/></svg><span data-support-label>Support</span></a>
   </nav>
@@ -768,6 +817,10 @@ html[dir="rtl"][data-skin="studio"] .card::after{-webkit-mask:radial-gradient(ci
     </div>
     <button class="btn icon" id="theme" type="button" aria-label="Toggle theme">
       <svg id="themeicon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"></svg>
+    </button>
+    <button class="btn" type="button" data-assistant aria-label="Server Assistant">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="7" rx="2"/><rect x="3" y="13" width="18" height="7" rx="2"/><path d="M7 7.5h.01M7 16.5h.01"/></svg>
+      <span class="lbl" data-i="n_assistant">Server Assistant</span>
     </button>
     <button class="btn sup" type="button" data-support aria-label="Support">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 8h1a4 4 0 0 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4z"/><path d="M6 2v2M10 2v2M14 2v2"/></svg>
@@ -854,9 +907,56 @@ html[dir="rtl"][data-skin="studio"] .card::after{-webkit-mask:radial-gradient(ci
 <footer>
   <div class="wrap footin">
     <div><span data-i="built">Built by</span> <a href="https://github.com/Plus98ir" target="_blank" rel="noopener">Plus98ir</a> · <span data-i="covers">project covers are picked up automatically from each repository</span></div>
-    <div class="foot-links"><a href="https://github.com/Plus98ir" target="_blank" rel="noopener">GitHub</a><a href="#" data-support data-support-label>Support</a><a href="#" id="totop" data-i="top">Back to top</a></div>
+    <div class="foot-links"><a href="https://assistant.corenetbase.com" data-assistant data-i="n_assistant">Server Assistant</a><a href="https://github.com/Plus98ir" target="_blank" rel="noopener">GitHub</a><a href="#" data-support data-support-label>Support</a><a href="#" id="totop" data-i="top">Back to top</a></div>
   </div>
 </footer>
+
+<!-- Server Assistant showcase modal -->
+<div class="asst-ov" id="asst-modal" role="dialog" aria-modal="true" aria-labelledby="asst-title">
+  <div class="asst-card">
+    <div class="asst-hd">
+      <div class="asst-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="7" rx="2"/><rect x="3" y="13" width="18" height="7" rx="2"/><path d="M7 7.5h.01M7 16.5h.01M11 7.5h6M11 16.5h4"/></svg></div>
+      <div class="asst-ht">
+        <h2 id="asst-title"><span data-i="asst_title">CoreNet Server Assistant</span><span class="asst-pill">assistant.corenetbase.com</span></h2>
+        <p data-i="asst_lead">A smart command center to monitor and manage 3x-ui panels with an AI assistant, visual outbound editor, Telegram Mini App, and secure SSH support.</p>
+      </div>
+      <button class="asst-x" type="button" id="asst-close" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+    </div>
+    <div class="asst-body">
+      <div class="asst-grid">
+        <div class="asst-feat">
+          <div class="asst-fh"><span class="asst-fi"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg></span><b data-i="asst_f1t">Multi-Panel 3x-ui Dashboard</b></div>
+          <p data-i="asst_f1d">Connect multiple 3x-ui panels with encrypted tokens, live CPU/RAM/traffic charts, online users, clients, inbounds, groups, and HWID control.</p>
+        </div>
+        <div class="asst-feat">
+          <div class="asst-fh"><span class="asst-fi"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2z"/></svg></span><b data-i="asst_f2t">Smart AI Panel Assistant</b></div>
+          <p data-i="asst_f2d">Diagnose issues, read logs, and manage clients by chatting — free with your own Gemini key or pay-per-use via AI Service, protected by Safe Mode.</p>
+        </div>
+        <div class="asst-feat">
+          <div class="asst-fh"><span class="asst-fi"><svg viewBox="0 0 24 24"><path d="M22 2 11 13"/><path d="M22 2 15 22l-4-9-9-4z"/></svg></span><b data-i="asst_f3t">Visual Outbounds Editor &amp; Tester</b></div>
+          <p data-i="asst_f3d">Test all Xray outbounds live and edit routing/outbound settings visually without hand-editing raw JSON.</p>
+        </div>
+        <div class="asst-feat">
+          <div class="asst-fh"><span class="asst-fi"><svg viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg></span><b data-i="asst_f4t">Telegram Bot &amp; Client Mini App</b></div>
+          <p data-i="asst_f4d">Permanent subscription links, client Mini App with single-user lock, announcement banners, and targeted Telegram broadcasts.</p>
+        </div>
+        <div class="asst-feat">
+          <div class="asst-fh"><span class="asst-fi"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></span><b data-i="asst_f5t">Expert Panel, Site &amp; SSH Support</b></div>
+          <p data-i="asst_f5d">Free initial check and transparent quote held in escrow until fixed, with one-time temporary SSH keys, live command logs, and instant Stop.</p>
+        </div>
+        <div class="asst-feat">
+          <div class="asst-fh"><span class="asst-fi"><svg viewBox="0 0 24 24"><path d="M21 12V7H5a2 2 0 0 1 0-4h14v4"/><path d="M3 5v14a2 2 0 0 0 2 2h16v-5"/><path d="M18 12a2 2 0 0 0 0 4h4v-4z"/></svg></span><b data-i="asst_f6t">Transparent Wallet &amp; Easy Top-up</b></div>
+          <p data-i="asst_f6d">No forced monthly subscription — pay only for actual usage via card-to-card or Telegram Stars, with low-balance alerts and daily caps.</p>
+        </div>
+      </div>
+      <div class="asst-note" data-i="asst_note">Free to sign up and manage your panels with your own Gemini API key. Sensitive tokens are encrypted with AES-GCM and never shown in plain text.</div>
+    </div>
+    <div class="asst-ft">
+      <a class="asst-go" href="https://assistant.corenetbase.com" target="_blank" rel="noopener"><span data-i="asst_open">Open Server Assistant</span><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <button class="btn" type="button" id="asst-close-btn" data-i="asst_close">Close</button>
+    </div>
+  </div>
+</div>
 
 
 <script>
@@ -941,7 +1041,24 @@ var T = {
     ad_fail:"Save failed: ", ad_live:"Loaded the live pins from GitHub.",
     welcome:"Welcome to PLUS98IR", headline:"Innovative projects for a <b>smarter</b> network",
     lead:"Open-source projects, network tools and modern solutions for a better and freer internet.",
-    n_home:"Home", n_projects:"Projects", motto:"Build · Share · Inspire", v_cards:"Cards view", v_compact:"Compact view"
+    n_home:"Home", n_projects:"Projects", n_assistant:"Server Assistant", motto:"Build · Share · Inspire", v_cards:"Cards view", v_compact:"Compact view",
+    asst_title:"CoreNet Server Assistant",
+    asst_lead:"A smart command center to monitor and manage 3x-ui panels with an AI assistant, visual outbound editor, Telegram Mini App, and secure SSH support.",
+    asst_f1t:"Multi-Panel 3x-ui Dashboard",
+    asst_f1d:"Connect multiple 3x-ui panels with encrypted tokens, live CPU/RAM/traffic charts, online users, clients, inbounds, groups, and HWID control.",
+    asst_f2t:"Smart AI Panel Assistant",
+    asst_f2d:"Diagnose issues, read logs, and manage clients by chatting — free with your own Gemini key or pay-per-use via AI Service, protected by Safe Mode.",
+    asst_f3t:"Visual Outbounds Editor & Tester",
+    asst_f3d:"Test all Xray outbounds live and edit routing/outbound settings visually without hand-editing raw JSON.",
+    asst_f4t:"Telegram Bot & Client Mini App",
+    asst_f4d:"Permanent subscription links, client Mini App with single-user lock, announcement banners, and targeted Telegram broadcasts.",
+    asst_f5t:"Expert Panel, Site & SSH Support",
+    asst_f5d:"Free initial check and transparent quote held in escrow until fixed, with one-time temporary SSH keys, live command logs, and instant Stop.",
+    asst_f6t:"Transparent Wallet & Easy Top-up",
+    asst_f6d:"No forced monthly subscription — pay only for actual usage via card-to-card or Telegram Stars, with low-balance alerts and daily caps.",
+    asst_note:"Free to sign up and manage your panels with your own Gemini API key. Sensitive tokens are encrypted with AES-GCM and never shown in plain text.",
+    asst_open:"Open Server Assistant",
+    asst_close:"Close"
   },
   fa: {
     eyebrow:"متن‌باز · ساخت ایران",
@@ -968,7 +1085,24 @@ var T = {
     ad_fail:"ذخیره نشد: ", ad_live:"پین‌های فعلی از گیت‌هاب خوانده شد.",
     welcome:"به PLUS98IR خوش آمدید", headline:"پروژه‌های نوآورانه برای شبکه‌ای <b>هوشمندتر</b>",
     lead:"پروژه‌های متن‌باز، ابزارهای شبکه و راهکارهای مدرن برای اینترنتی بهتر و آزادتر.",
-    n_home:"خانه", n_projects:"پروژه‌ها", motto:"بساز · به اشتراک بگذار · الهام بده", v_cards:"نمای کارتی", v_compact:"نمای فشرده"
+    n_home:"خانه", n_projects:"پروژه‌ها", n_assistant:"دستیار سرور", motto:"بساز · به اشتراک بگذار · الهام بده", v_cards:"نمای کارتی", v_compact:"نمای فشرده",
+    asst_title:"دستیار مدیریت سرور CoreNet",
+    asst_lead:"مرکز مدیریت هوشمند پنل‌های 3x-ui با دستیار هوش مصنوعی، ویرایشگر گرافیکی خروجی‌ها، ربات و مینی‌اپ تلگرام و پشتیبانی امن SSH.",
+    asst_f1t:"داشبورد زنده و مدیریت چند پنل 3x-ui",
+    asst_f1d:"اتصال هم‌زمان چند پنل با توکن رمزنگاری‌شده، آمار زنده CPU/RAM/ترافیک، کاربران آنلاین، کلاینت‌ها، اینباندها، گروه‌ها و مدیریت HWID.",
+    asst_f2t:"دستیار هوشمند AI متصل به پنل",
+    asst_f2d:"عیب‌یابی، بررسی لاگ و مدیریت کلاینت‌ها با گفتگوی فارسی؛ رایگان با کلید Gemini شخصی یا «AI سرویس» با کیف پول و حالت امن (Safe Mode).",
+    asst_f3t:"ویرایشگر و تست خروجی‌ها (Outbounds)",
+    asst_f3d:"تست زنده‌ی همه‌ی خروجی‌های Xray روی پنل و ویرایش گرافیکی تنظیمات بدون درگیری با JSON خام.",
+    asst_f4t:"ربات تلگرام و مینی‌اپ اختصاصی کاربران",
+    asst_f4d:"لینک اشتراک ثابت، مینی‌اپ نمایش حجم و لینک با قفل تک‌کاربره، بنر اطلاع‌رسانی و ارسال پیام گروهی در تلگرام.",
+    asst_f5t:"پشتیبانی تخصصی پنل، سایت و SSH امن",
+    asst_f5d:"بررسی اولیه رایگان و برآورد شفاف با پرداخت امانی تا پایان کار؛ دسترسی SSH با کلید موقت یک‌بارمصرف، لاگ زنده و دکمه‌ی قطع فوری.",
+    asst_f6t:"کیف پول شفاف (کارت به کارت و استارز)",
+    asst_f6d:"بدون اشتراک ماهانه اجباری؛ پرداخت دقیق به‌اندازه‌ی مصرف واقعی با کارت به کارت یا استارز تلگرام، هشدار موجودی کم و سقف روزانه.",
+    asst_note:"ثبت‌نام، مدیریت پنل‌ها و استفاده با کلید Gemini شخصی کاملاً رایگان است. تمام توکن‌ها با AES-GCM رمزنگاری می‌شوند و به‌صورت خام ذخیره نمی‌شوند.",
+    asst_open:"ورود به دستیار سرور",
+    asst_close:"بستن"
   }
 };
 
@@ -1152,6 +1286,23 @@ $("#totop").addEventListener("click", function(e){ e.preventDefault(); window.sc
 (function(){
   var h = document.querySelectorAll('.side [data-nav="home"]');
   for (var i = 0; i < h.length; i++) h[i].addEventListener("click", function(e){ e.preventDefault(); window.scrollTo({top:0, behavior:"smooth"}); });
+  var ov = $("#asst-modal");
+  function openAsst(e){
+    if (e && (e.ctrlKey || e.metaKey || e.shiftKey || e.button === 1)) return;
+    if (e) e.preventDefault();
+    ov.classList.add("on");
+    document.body.style.overflow = "hidden";
+  }
+  function closeAsst(){
+    ov.classList.remove("on");
+    document.body.style.overflow = "";
+  }
+  var triggers = document.querySelectorAll("[data-assistant]");
+  for (var j = 0; j < triggers.length; j++) triggers[j].addEventListener("click", openAsst);
+  $("#asst-close").addEventListener("click", closeAsst);
+  $("#asst-close-btn").addEventListener("click", closeAsst);
+  ov.addEventListener("click", function(e){ if (e.target === ov) closeAsst(); });
+  document.addEventListener("keydown", function(e){ if (e.key === "Escape" && ov.classList.contains("on")) closeAsst(); });
 })();
 document.addEventListener("keydown", function(e){
   var top = $("#q2"), box = top.offsetParent ? top : $("#q");
