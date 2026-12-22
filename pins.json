@@ -1,3 +1,9 @@
 {
-  "pins": []
+  "pins": [
+    "Smart-Caddy",
+    "Saila",
+    "CDN-Clean-Scanner",
+    "luci-theme-corenet",
+    "luci-app-traffic-quota"
+  ]
 }
