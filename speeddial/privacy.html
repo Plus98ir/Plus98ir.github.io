@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Speed Dial</title>
+  <style>
+    :root {
+      --bg: #0f111a;
+      --card: #171a29;
+      --border: rgba(255, 255, 255, 0.1);
+      --text: #e6e8f2;
+      --muted: #9aa3ba;
+      --accent: #818cf8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 40px 20px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 36px 40px;
+    }
+    h1 { margin: 0 0 6px; font-size: 28px; }
+    .updated { color: var(--muted); font-size: 14px; margin-bottom: 28px; }
+    h2 { margin: 28px 0 10px; font-size: 19px; color: var(--accent); }
+    p, li { color: var(--text); font-size: 15px; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    code {
+      background: rgba(255, 255, 255, 0.08);
+      padding: 2px 6px;
+      border-radius: 5px;
+      font-size: 13px;
+    }
+    a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy for Speed Dial</h1>
+    <div class="updated">Last updated: 2026-12-26</div>
+
+    <h2>What Data We Collect</h2>
+    <p>Speed Dial stores only the data you explicitly create or configure inside the extension:</p>
+    <ul>
+      <li>Your saved Speed Dial tiles (site titles, URLs, custom icons, colors, and sizes).</li>
+      <li>Your layout and appearance settings (grid columns, glass effects, clock/search toggles, wallpaper preferences, and wallpaper collections).</li>
+      <li>Cached copies of site icons and uploaded local wallpapers for fast offline display.</li>
+      <li>Optional backup snapshots and, if you configure it, your personal Google Apps Script webhook URL.</li>
+    </ul>
+    <p>Speed Dial does <strong>not</strong> collect browsing history, analytics, telemetry, cookies, passwords, or personal identity information.</p>
+
+    <h2>How Data Is Stored</h2>
+    <ul>
+      <li>All tiles, settings, cached icons, uploaded wallpapers, and local backup snapshots are stored locally in your browser (<code>chrome.storage.local</code> and <code>localStorage</code>).</li>
+      <li>Your tile list is also written to <code>chrome.storage.sync</code> so Chrome can sync your bookmarks across your signed-in devices (governed by Google Chrome's sync settings).</li>
+    </ul>
+
+    <h2>Third-Party Services</h2>
+    <p>Speed Dial connects to external services only for these user-initiated features:</p>
+    <ul>
+      <li><strong>Site Icon Discovery:</strong> When you add a tile or refresh icons, the extension fetches the site's favicon/manifest icon directly from that site and falls back to Google Favicons (<code>www.google.com/s2/favicons</code>) or DuckDuckGo Icons (<code>icons.duckduckgo.com</code>) using only the tile's domain name.</li>
+      <li><strong>Online Wallpapers:</strong> When you browse online wallpapers in Settings, the extension queries Wallhaven (<code>wallhaven.cc</code>) or Wikimedia Commons (<code>commons.wikimedia.org</code>) to display wallpaper thumbnails and images.</li>
+      <li><strong>Optional Google Drive Backup:</strong> If you choose Google Drive as your backup destination and paste your own Google Apps Script Web App URL, the extension sends your Speed Dial JSON backup directly to that URL (your own Google Drive account). If you leave Backup Destination on "Local Storage", no backup data ever leaves your device.</li>
+    </ul>
+
+    <h2>Data Sharing</h2>
+    <p>We do not sell, rent, or share your data with any third parties. The developer has no access to your tiles, settings, or backups.</p>
+
+    <h2>Data Retention and Deletion</h2>
+    <p>All data remains under your control. You can delete individual tiles, clear local backup snapshots in Settings, or remove all extension data at any time by uninstalling the extension.</p>
+
+    <h2>Changes to This Policy</h2>
+    <p>If this privacy policy changes, the updated version will be published at this URL with a revised "Last updated" date.</p>
+
+    <h2>Contact</h2>
+    <p>For privacy questions or support, please contact the developer via the support contact listed on the Speed Dial Chrome Web Store page or at <a href="https://corenetbase.com">corenetbase.com</a>.</p>
+  </main>
+</body>
+</html>
